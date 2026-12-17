@@ -1,15 +1,11 @@
-# 🎰 LNbits Slot 2
+# LNbits Slot 2 → SATS SLOT
 
-ライトニングネットワーク（LNbits）のAPIを活用した、信頼不要のWebスロットマシンです。
+**このゲームは「ビットコインのおもちゃばこ」に引っ越して、3D になりました。**
+👉 https://satoshi-catcher.pages.dev/slot/
 
-## 📝 概要
-LNbitsのマイクロペイメント機能を体感できるスロットゲームです。中央集権的な仕組みを排除し、コードとライトニングネットワークが織りなす次世代のエンターテインメントを形にしています。
+**This game has moved to the Bitcoin Toybox and is now 3D:** https://satoshi-catcher.pages.dev/slot/
 
-## 🚀 特徴
-- ⚡ LNbitsインテグレーションによるシームレスな決済体験
-- 🛠️ 自分のLNbitsインスタンスや環境と連携可能なカスタマイズ性
-- 🔒 自己主権（Non-custodial）思想をリスペクトした設計
-
-## ⚡ Value for Value
-このアプリの開発やアップデートを応援してくださる方は、1サトシからのチップをお願いします。
-- Lightning Address: brashridge65@walletofsatoshi.com
+- このリポジトリの `index.html` は、新しい場所へ案内するだけのページです（GitHub Pages で開くと、自動で移動します）。前のゲームのコードは、git の履歴に残っています。
+- 新しいゲームのソース：https://github.com/CK121212195/Satoshi-Catcher （`slot/`）
+- 投げ銭の受け取り先（Lightning Address）：`kotokoto@walletofsatoshi.com`
+- 新しい版は、無料の「あそびクレジット」だけで動きます（LNbits の支払いは使っていません）。
